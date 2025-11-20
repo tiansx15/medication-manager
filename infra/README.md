@@ -1,7 +1,7 @@
 CDK Infra
 
 Requirements:
-- Node 20
+- Node 18
 - AWS CDK v2 installed globally: `npm install -g aws-cdk@2`
 - From infra/ run `npm install` then `cdk bootstrap` and `cdk deploy`
 
